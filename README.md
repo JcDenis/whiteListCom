@@ -17,7 +17,7 @@ A [user guide in French](https://github.com/JcDenis/whiteListCom/blob/master/doc
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1+
+* PHP 8.2+
 * permissions to manage antispam
 
 ## USAGE
