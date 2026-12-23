@@ -16,7 +16,7 @@ Le plugin n'a pas de page d'administration : ses deux filtres se règlent depuis
 
 ## Ouvrir les filtres
 
-1. Ouvrez « Antispam » dans le menu « Blog ».
+1. Ouvrez « Antispam » dans le menu « Plugins ».
 2. Dans la liste des filtres, repérez « Noms réservés » et « Auteurs non modérés ». Ils sont actifs dès l'installation.
 3. Cliquez sur l'icône de réglages à droite de la ligne du filtre voulu.
 
